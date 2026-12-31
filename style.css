@@ -1,0 +1,18 @@
+:root { --bg: #f7f4ee; --ink: #1d2536; --mute: #5a6172; --line: #e2ddd2; --accent: #c8563a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #141821; --ink: #eceae4; --mute: #a3a9b6; --line: #2a303c; --accent: #e88a6c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, "Segoe UI", Inter, Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+p, li { color: var(--ink); }
+.lede { color: var(--mute); margin: 0 0 32px; }
+a { color: var(--accent); }
+nav { display: flex; gap: 18px; font-size: 0.95rem; margin-bottom: 40px; }
+nav a { color: var(--mute); text-decoration: none; }
+nav a:hover { color: var(--ink); }
+.channels { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.channels li { display: flex; gap: 16px; align-items: center; padding: 14px; border: 1px solid var(--line); border-radius: 14px; }
+.channels b { display: block; }
+.channels span { color: var(--mute); font-size: 0.95rem; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--mute); font-size: 0.9rem; }
